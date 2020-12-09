@@ -14,7 +14,7 @@ Line 1: `(MEDEVAC Indicator)(ACID)(Weight Category)(Voice Capabilities)(SFI)`
 * Weight Category: as defined by the aircrafts flight plan. Displays "-" for light and "+" for heavy. 
 * SFI: The special field indicator is an alpha numeric field that is used by some FIRs to pass information for coordination. In the plugin it is implemented as follows: display the second character of the scratchpad if the scratchpad is formatted as "(space)N" or "(space)N(space)REMARKS".
 
-Line 2: `(Mode C Altitude)(VMR)(Cleared Alt)(Final Altitude)(GS)(Assigned Speed or Mach)
+Line 2: `(Mode C Altitude)(VMR)(Cleared Alt)(Final Altitude)(GS)(Assigned Speed or Mach)`
 * Current mode C altitude readout in 100s of feet.
 * Cleared altitude (shown in orange) prefixed by "C"
     * If current altitude is within 200 feet of the cleared altitude this is automatically suppressed unless _extended altitude_ is toggled on for the data tag
