@@ -39,4 +39,4 @@ Pan, zoom and relocate are static buttons that are not functional (ES allows you
 The range display shows the horizontal coverage of your radar. 
 
 ### Quick Look (Qck Look)
-Changes all bravo tags to alpha tags. Any tag moved during a quick look will remain in alpha tag status after Quick look is disabled.
+Opens a submenu where nearby controller CJS can be toggled. The Quick Look function forces tags owned by the selected CJS' to display in the same format as your own jurisdictional targets.
